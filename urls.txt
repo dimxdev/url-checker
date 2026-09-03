@@ -1,0 +1,20 @@
+# Daftar URL untuk dicek — 1 URL per baris. Baris diawali '#' = komentar.
+https://github.com
+https://www.rust-lang.org
+https://example.com
+https://www.google.com
+https://www.cloudflare.com
+https://docs.rs
+https://www.mozilla.org
+https://www.wikipedia.org
+
+# Endpoint yang sengaja lambat (buat lihat efek concurrency)
+https://httpbin.org/delay/1
+https://httpbin.org/delay/2
+https://httpbin.org/delay/3
+
+# Endpoint yang sengaja gagal / DOWN
+https://httpbin.org/status/200
+https://httpbin.org/status/404
+https://httpbin.org/status/500
+https://this-domain-does-not-exist-xyz-123.com

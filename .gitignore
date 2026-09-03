@@ -1,0 +1,6 @@
+/target
+/docs/
+/out/
+results_*.json
+results_*.csv
+/history/

@@ -1,0 +1,24 @@
+# Konfigurasi default url-checker.
+# Prioritas nilai: flag CLI  >  file ini  >  default bawaan program.
+# Semua baris boleh dihapus/dikomentari — yang hilang otomatis pakai default.
+
+[settings]
+timeout_seconds  = 10
+max_retries      = 2
+concurrent_limit = 50
+method           = "GET"      # GET | HEAD | POST
+
+[export]
+json = false
+csv  = false
+
+[interval]
+enabled = false      # true = mode monitoring berulang
+seconds = 60
+
+[notify]
+on_down = true       # tampilkan blok alert daftar URL yang DOWN
+
+[history]
+enabled = false      # true = catat tiap putaran ke history/log_<tanggal>.jsonl
+dir     = "history"

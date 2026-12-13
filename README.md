@@ -30,6 +30,16 @@ Alasan Rust unggul di sini → [Kenapa Rust jago untuk concurrency](#kenapa-rust
 
 ---
 
+## Tampilan
+
+<p align="center">
+  <img src="docs/screenshots/url-checker-1.webp" width="100%" alt="url-checker" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/url-checker-2.webp" width="49%" alt="url-checker" />
+  <img src="docs/screenshots/url-checker-3.webp" width="49%" alt="url-checker" />
+</p>
+
 ## Fitur
 
 - Cek ratusan URL bersamaan, dibatasi concurrent limit (`Semaphore`)
